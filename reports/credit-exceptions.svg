@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="350" viewBox="0 0 720 350" role="img" aria-labelledby="title desc">
+<title id="title">Unresolved cancellation credits by reason</title>
+<desc id="desc">November 2011. Bars show unmatched value in pounds by review reason.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#183334}.title{font-weight:700;font-size:27px}.note{font-size:14px}.label,.number{font-size:15px}.number{font-weight:700}</style>
+<rect width="720" height="350" rx="14" fill="#F5FAFA"/>
+<text x="32" y="44" class="title">Unresolved cancellation credits</text>
+<text x="32" y="69" class="note">November 2011 · £26,670.88 to review</text>
+<text x="32" y="112" class="label">Missing buyer reference</text>
+<text x="688" y="112" class="number" text-anchor="end">£18,330.44 · 23 lines</text>
+<rect x="32" y="123" width="380" height="13" rx="3" fill="#DEF0EF"/>
+<rect x="32" y="123" width="380.00" height="13" rx="3" fill="#147D78"/>
+<text x="32" y="176" class="label">No eligible earlier sale in slice</text>
+<text x="688" y="176" class="number" text-anchor="end">£8,125.10 · 280 lines</text>
+<rect x="32" y="187" width="380" height="13" rx="3" fill="#DEF0EF"/>
+<rect x="32" y="187" width="168.44" height="13" rx="3" fill="#147D78"/>
+<text x="32" y="240" class="label">Insufficient earlier units</text>
+<text x="688" y="240" class="number" text-anchor="end">£215.34 · 12 lines</text>
+<rect x="32" y="251" width="380" height="13" rx="3" fill="#DEF0EF"/>
+<rect x="32" y="251" width="4.46" height="13" rx="3" fill="#147D78"/>
+<line x1="32" x2="688" y1="301" y2="301" stroke="#C1DCDA"/>
+<text x="32" y="325" class="note">UCI Online Retail · October history included</text>
+</svg>
